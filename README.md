@@ -12,7 +12,7 @@ I am a double degree student in **Mathematics and Computer Science** passionate 
 * **Tools:** Git, Docker, Maven, LaTeX
 
 ### 📫 Let's connect
-You can reach out to me and view my full academic trajectory on my [LinkedIn Profile](www.linkedin.com/in/sofía-molina-amores-31712731a).
+You can reach out to me and view my full academic trajectory on my [LinkedIn Profile](https://www.linkedin.com/in/sofía-molina-amores-31712731a).
 
 ---
 *Note: Due to academic policies, most of my university coursework and algorithms are kept in private repositories. I am currently building new personal backend projects that will be showcased here soon!*
