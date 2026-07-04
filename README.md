@@ -3,7 +3,7 @@
 I am a double degree student in **Mathematics and Computer Science** passionate about algorithmic optimization, complex problem-solving, and building scalable backend systems.
 
 ### 🌱 What I'm currently working on
-* **Backend Development:** Deepening my knowledge of **Java** and the **Spring Boot** ecosystem to build robust APIs.
+* **Backend Development:** Deepening my knowledge of **Java** and the **Spring Boot**.
 * **Algorithmic Training:** Consistently practicing Data Structures and Algorithms to optimize code efficiency.
 * **Academic Research:** Preparing my joint Bachelor's Thesis on Topological Data Analysis (TDA) and Artificial Intelligence applied to biomedicine.
 
